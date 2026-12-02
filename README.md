@@ -2,7 +2,7 @@
 
 Full Stack AI Engineer at SageTeck in Islamabad, with a background in cybersecurity.
 
-At work I build product features, backend services, multi-tenant data access, and speech-to-text pipelines that run on our own GPUs. In my own time I mostly build tools for working with Claude Code.
+At work I build product features, backend services, multi-tenant data access, and speech-to-text pipelines that run on our own GPUs. In my own time I build developer tools.
 
 **Projects**
 
